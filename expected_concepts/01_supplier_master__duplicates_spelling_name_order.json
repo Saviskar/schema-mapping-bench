@@ -1,0 +1,15 @@
+{
+  "supplier_id": "SupplierID",
+  "Supplier Name": "SupplierName",
+  "Contact Person ": "ContactPersonName",
+  "Phone/Mobile": "SupplierPhone",
+  "e-mail": "SupplierEmail",
+  "City/Town": "City",
+  "country": "Country",
+  "Postal Code": "PostalCode",
+  "VAT No.": "TaxRegistrationNumber",
+  "Pmt Terms": "PaymentTerms",
+  "Category": "SupplierCategory",
+  "Onboarded On": "SupplierOnboardingDate",
+  "Active?": "IsActive"
+}

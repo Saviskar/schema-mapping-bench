@@ -1,0 +1,11 @@
+{
+  "Region": "SalesRegion",
+  "Category": "ProductCategory",
+  "Q1": "Q1Revenue",
+  "Q2": "Q2Revenue",
+  "Q3": "Q3Revenue",
+  "Q4": "Q4Revenue",
+  "FY Total": "AnnualRevenue",
+  "YoY %": "YoYGrowthPercent",
+  "Notes": "Notes"
+}

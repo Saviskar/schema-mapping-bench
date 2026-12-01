@@ -1,0 +1,15 @@
+{
+  "SHKEY": "ShipmentID",
+  "SHREF": "SalesOrderNumber",
+  "SHLOC1": "OriginHub",
+  "SHLOC2  ": "DestinationCity",
+  "SHVND": "CarrierName",
+  "SHDT1": "ShipDate",
+  "SHDT2": "EstimatedArrivalDate",
+  "SHDT3": "DeliveryDateTime",
+  "SHQTY": "GrossWeight",
+  "SHSIZ": "ParcelDimensions",
+  "SHMTR": "LaneDistance",
+  "SHVAL": "FreightCost",
+  "SHSTS ": "ShipmentStatus"
+}
